@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Just Time',
         short_name: 'Just Time',
         description:
-          'アカウント不要の時間計測。無料・広告なし・ログイン不要・オフライン対応。A local time tracker — free, no ads, no login, offline.',
-        lang: 'ja',
+          'A local time tracker — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#0F766E',
         background_color: '#F3FBFA',
         display: 'standalone',

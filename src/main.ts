@@ -15,7 +15,7 @@ interface Task {
 }
 interface State { lang: Lang; tasks: Task[] }
 
-let state: State = { lang: 'ja', tasks: [] };
+let state: State = { lang: 'en', tasks: [] };
 let t: Dict = dicts.ja;
 let draft = '';
 const app = document.getElementById('app')!;
@@ -49,7 +49,7 @@ function normalize(raw: unknown): State {
       });
     }
   }
-  return { lang: isLang(o.lang) ? o.lang : 'ja', tasks };
+  return { lang: isLang(o.lang) ? o.lang : 'en', tasks };
 }
 
 let saveChain: Promise<void> = Promise.resolve();
@@ -299,7 +299,7 @@ async function boot(): Promise<void> {
   try {
     state = normalize(await idbLoad(DB));
   } catch {
-    state = { lang: 'ja', tasks: [] };
+    state = { lang: 'en', tasks: [] };
     showSaveBanner();
   }
   t = dicts[state.lang];
