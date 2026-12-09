@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/hakaru-dake/',
+        id: '/just-time/',
         name: 'Just Time',
         short_name: 'Just Time',
         description:
